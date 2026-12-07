@@ -3,7 +3,9 @@ Learning path at Mazen Analytics (Dec 2026 - Mar 2027)
 
 ## Progress
 - [x] Statistics (Exam: 9/10)
-- [ ] Excel Basics
+![Statistics Certificate](certificates/statistics-certificate.png)
+
+[Download PDF](certificates/statistics-certificate.pdf)- [ ] Excel Basics
 - [ ] Excel Advanced
 - [ ] Tableau
 - [ ] Power BI
