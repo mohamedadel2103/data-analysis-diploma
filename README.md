@@ -6,8 +6,7 @@ Learning path at Mazen Analytics (Dec 2026 - Mar 2027)
 ![Statistics Certificate](certificates/statistics-certificate.png)
 
 [Download PDF](certificates/statistics-certificate.pdf)
-- [ ] Excel Basics
-- [ ] Excel Advanced
+- [ ] Excel (in progress): see [Excel tasks](Excel/README.md)- [ ] Excel Advanced
 - [ ] Tableau
 - [ ] Power BI
 - [ ] SQL
