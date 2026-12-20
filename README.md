@@ -15,4 +15,5 @@ Learning path at Mazen Analytics (Dec 2026 - Mar 2027)
 - [ ] Business Skills
 
 ## Projects
-Coming soon...
+- [Horizon Hotels: EDA with Pivot Tables](Excel/README.md)
+- [SmartFacilities: Patterns & Trends](Excel/README.md)
