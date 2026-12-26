@@ -2,7 +2,19 @@
 
 Task from my Data Analysis diploma (Mazen Analytics). I built an interactive **Excel dashboard** that tells the sales story of an electronics store from January to June 2025.
 
+This is My First Dashboard.
+
+
 ![Sales Dashboard](image/dashboard.png)
+
+
+
+
+
+https://github.com/user-attachments/assets/b5dda614-d614-40b4-9451-2969311ac46f
+
+
+
 
 **Tools:** Excel (Pivot Tables, Pivot Charts, Slicers, Timeline, dashboard design)
 
